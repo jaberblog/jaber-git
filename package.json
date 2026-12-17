@@ -4,7 +4,8 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-    "start": "git add . && git commit -m '1234' && git push"
+    "start": "git add . && git commit -m '1234' && git push",
+    "del": "git rm -r --cached . && git add -A && git commit -m 'asdf' && git push"
   },
   "repository": {
     "type": "git",
